@@ -1,0 +1,5 @@
+{
+  "accuracy": 0.9982142857142857,
+  "model_type": "Multimodal_Late_Fusion",
+  "architecture": "Late Fusion of Speech and Text"
+}

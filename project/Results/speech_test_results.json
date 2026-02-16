@@ -1,0 +1,13 @@
+{
+  "overall_accuracy": 0.9964285714285714,
+  "per_emotion_accuracy": {
+    "angry": 0.9875,
+    "disgust": 1.0,
+    "fear": 1.0,
+    "happy": 1.0,
+    "neutral": 1.0,
+    "surprise": 0.9875,
+    "sad": 1.0
+  },
+  "test_samples": 560
+}

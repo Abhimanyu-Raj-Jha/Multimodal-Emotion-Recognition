@@ -1,0 +1,5 @@
+{
+  "accuracy": 0.12678571428571428,
+  "model_type": "Text_LSTM",
+  "architecture": "Bidirectional LSTM with word embeddings"
+}

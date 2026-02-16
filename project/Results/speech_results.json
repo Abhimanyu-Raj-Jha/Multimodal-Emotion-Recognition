@@ -1,0 +1,5 @@
+{
+  "accuracy": 0.9964285714285714,
+  "model_type": "Speech_LSTM",
+  "architecture": "LSTM with Mel-Spectrogram features"
+}
